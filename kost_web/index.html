@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi & Pencarian Kost Surabaya Timur</title>
+    <meta name="description" content="Temukan dan jelajahi data kost-kostan terbaik di sekitar ITS dan UNAIR Surabaya Timur dengan peta interaktif.">
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet Native CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    
+    <!-- Phosphor Icons for aesthetic icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="ph-fill ph-house-line"></i>
+                <div>
+                    <h1>KostFinder Surabaya</h1>
+                    <p>Zona ITS & UNAIR</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Map Section -->
+        <section class="map-section glass-panel">
+            <div class="section-header">
+                <h2><i class="ph ph-map-trifold"></i> Persebaran Lokasi Kost</h2>
+            </div>
+            <div id="map" class="map-container">
+                <div class="loading-overlay" id="mapLoading">
+                    <i class="ph ph-spinner-gap spinner"></i>
+                    Memuat Peta...
+                </div>
+            </div>
+        </section>
+
+        <!-- Control & Filter Section -->
+        <section class="controls-section glass-panel">
+            <div class="search-bar">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Cari nama kost, alamat, atau fasilitas...">
+            </div>
+            
+            <div class="filters">
+                <div class="filter-group">
+                    <label>Harga Minimum</label>
+                    <div class="input-with-icon">
+                        <span>Rp</span>
+                        <input type="number" id="minPrice" placeholder="0">
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Harga Maksimum</label>
+                    <div class="input-with-icon">
+                        <span>Rp</span>
+                        <input type="number" id="maxPrice" placeholder="Tanpa batas">
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Urutkan Berdasarkan</label>
+                    <div class="custom-select">
+                        <select id="sortSelect">
+                            <option value="default">Relevansi (Default)</option>
+                            <option value="price_asc">Harga Termurah</option>
+                            <option value="price_desc">Harga Termahal</option>
+                            <option value="dist_its">Terdekat dari ITS</option>
+                            <option value="dist_unair">Terdekat dari UNAIR</option>
+                        </select>
+                        <i class="ph ph-caret-down"></i>
+                    </div>
+                </div>
+                
+                <button type="button" id="resetBtn" class="btn-secondary">
+                    <i class="ph ph-arrow-counter-clockwise"></i> Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Results Info & Stats -->
+        <div class="results-info">
+            <p>Menampilkan <strong id="resultCount">0</strong> tempat kost.</p>
+        </div>
+
+        <!-- Cards Grid -->
+        <section class="cards-grid" id="kostGrid">
+            <!-- Cards will be populated dynamically -->
+        </section>
+        
+        <div class="loading-overlay module-loading" id="dataLoading">
+            <i class="ph ph-spinner-gap spinner"></i>
+            Mengambil Data CSV...
+        </div>
+        
+        <div class="empty-state hidden" id="emptyState">
+            <i class="ph ph-magnifying-glass-minus empty-icon"></i>
+            <h3>Kost Tidak Ditemukan</h3>
+            <p>Coba gunakan kata kunci lain atau perlebar batas harga pencarianmu.</p>
+        </div>
+
+        <!-- Pagination -->
+        <section class="pagination-section">
+            <button class="btn-icon" id="prevBtn" disabled><i class="ph ph-caret-left"></i> Sebelumnya</button>
+            <div class="page-numbers" id="pageNumbers">
+                <!-- Page numbers generated here -->
+            </div>
+            <button class="btn-icon" id="nextBtn" disabled>Selanjutnya <i class="ph ph-caret-right"></i></button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Dibangun secara lokal melalui file CSV. Zero-database architecture.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+</body>
+</html>

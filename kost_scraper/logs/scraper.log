@@ -1,0 +1,129 @@
+2026-04-14 11:33:06,002 - KostScraper - INFO - Initializing Google Maps Scraper...
+2026-04-14 11:33:06,026 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:33:29,454 - KostScraper - ERROR - Error during Google Maps scraping (kos ITS): Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#searchboxinput") to be visible
+
+2026-04-14 11:33:34,545 - KostScraper - INFO - Got 0 data for keyword 'kos ITS'
+2026-04-14 11:33:34,548 - KostScraper - INFO - Starting Google Maps search for: kos UNAIR
+2026-04-14 11:33:58,135 - KostScraper - ERROR - Error during Google Maps scraping (kos UNAIR): Page.wait_for_selector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator("#searchboxinput") to be visible
+
+2026-04-14 11:33:59,306 - KostScraper - INFO - Got 0 data for keyword 'kos UNAIR'
+2026-04-14 11:33:59,307 - KostScraper - INFO - Starting Google Maps search for: kost dekat ITS
+2026-04-14 11:35:44,318 - KostScraper - INFO - Initializing Google Maps Scraper...
+2026-04-14 11:35:44,329 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:35:51,343 - KostScraper - INFO - Scrolling map results...
+2026-04-14 11:35:59,355 - KostScraper - INFO - Scraped 30 items for keyword 'kos ITS'
+2026-04-14 11:36:00,529 - KostScraper - INFO - Got 30 data for keyword 'kos ITS'
+2026-04-14 11:36:00,531 - KostScraper - INFO - Starting Google Maps search for: kos UNAIR
+2026-04-14 11:36:10,838 - KostScraper - INFO - Scrolling map results...
+2026-04-14 11:36:19,546 - KostScraper - INFO - Scraped 30 items for keyword 'kos UNAIR'
+2026-04-14 11:36:20,693 - KostScraper - INFO - Got 30 data for keyword 'kos UNAIR'
+2026-04-14 11:36:20,694 - KostScraper - INFO - Starting Google Maps search for: kost dekat ITS
+2026-04-14 11:36:31,838 - KostScraper - INFO - Scrolling map results...
+2026-04-14 11:36:40,308 - KostScraper - INFO - Scraped 30 items for keyword 'kost dekat ITS'
+2026-04-14 11:36:41,459 - KostScraper - INFO - Got 30 data for keyword 'kost dekat ITS'
+2026-04-14 11:36:41,460 - KostScraper - INFO - Starting Google Maps search for: kost dekat UNAIR
+2026-04-14 11:36:45,995 - KostScraper - INFO - Scrolling map results...
+2026-04-14 11:36:54,628 - KostScraper - INFO - Scraped 30 items for keyword 'kost dekat UNAIR'
+2026-04-14 11:36:55,824 - KostScraper - INFO - Got 30 data for keyword 'kost dekat UNAIR'
+2026-04-14 11:36:55,851 - KostScraper - INFO - Deduplicated data: 120 -> 86
+2026-04-14 11:36:55,860 - KostScraper - INFO - Filtered by radius <= 5.0km. Remaining: 0
+2026-04-14 11:36:55,861 - KostScraper - WARNING - No data to export.
+2026-04-14 11:38:25,615 - KostScraper - INFO - Initializing Google Maps Scraper...
+2026-04-14 11:38:25,623 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:38:32,346 - KostScraper - INFO - Scrolling map results...
+2026-04-14 11:38:39,592 - KostScraper - INFO - Scraped 30 items for keyword 'kos ITS'
+2026-04-14 11:38:40,714 - KostScraper - INFO - Got 30 data for keyword 'kos ITS'
+2026-04-14 11:38:40,714 - KostScraper - INFO - Starting Google Maps search for: kos UNAIR
+2026-04-14 11:51:24,461 - KostScraper - INFO - Initializing Production Kost Scraper...
+2026-04-14 11:51:24,461 - KostScraper - INFO - --- GMAPS: Searching for 'kos ITS' ---
+2026-04-14 11:51:24,461 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:52:25,152 - KostScraper - ERROR - Error during GMaps URL collection (kos ITS): Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www.google.com/maps/search/kos+ITS", waiting until "networkidle"
+
+2026-04-14 11:52:26,332 - KostScraper - INFO - Finished deep scraping 'kos ITS', got 0 records.
+2026-04-14 11:52:26,332 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos ITS' ---
+2026-04-14 11:52:26,333 - KostScraper - INFO - Starting Mamikos search for: kos ITS
+2026-04-14 11:52:39,635 - KostScraper - INFO - Found 0 items from Mamikos for 'kos ITS'
+2026-04-14 11:52:39,637 - KostScraper - WARNING - No data retrieved from any source. Exiting.
+2026-04-14 11:55:09,775 - KostScraper - INFO - Initializing Production Kost Scraper...
+2026-04-14 11:55:09,775 - KostScraper - INFO - --- GMAPS: Searching for 'kos ITS' ---
+2026-04-14 11:55:09,775 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:55:14,279 - KostScraper - INFO - Scrolling map results to find listings for 'kos ITS'...
+2026-04-14 11:55:14,346 - KostScraper - INFO - Found 2 URLs for 'kos ITS'. Starting Deep Scrape...
+2026-04-14 11:55:19,074 - KostScraper - INFO - Finished deep scraping 'kos ITS', got 2 records.
+2026-04-14 11:55:19,075 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos ITS' ---
+2026-04-14 11:55:19,075 - KostScraper - INFO - Starting Mamikos search for: kos ITS
+2026-04-14 11:55:34,064 - KostScraper - INFO - Found 0 items from Mamikos for 'kos ITS'
+2026-04-14 11:55:34,064 - KostScraper - INFO - Starting Data Fusion and Deduplication...
+2026-04-14 11:55:34,069 - KostScraper - INFO - Deduplicator dropped 0 exact duplicate names.
+2026-04-14 11:55:34,071 - KostScraper - INFO - Cleaning data and calculating distances...
+2026-04-14 11:55:34,251 - KostScraper - INFO - Data successfully exported to data\kost_data.xlsx
+2026-04-14 11:55:34,251 - KostScraper - INFO - Generating map visualization...
+2026-04-14 11:55:34,262 - KostScraper - INFO - Map saved to data\kost_map_visualization.html
+2026-04-14 11:56:10,386 - KostScraper - INFO - Initializing Production Kost Scraper...
+2026-04-14 11:56:10,386 - KostScraper - INFO - --- GMAPS: Searching for 'kos ITS' ---
+2026-04-14 11:56:10,387 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 11:56:15,048 - KostScraper - INFO - Scrolling map results to find listings for 'kos ITS'...
+2026-04-14 11:56:59,728 - KostScraper - INFO - Found 97 URLs for 'kos ITS'. Starting Deep Scrape...
+2026-04-14 11:58:11,167 - KostScraper - INFO - Finished deep scraping 'kos ITS', got 97 records.
+2026-04-14 11:58:11,168 - KostScraper - INFO - --- GMAPS: Searching for 'kos UNAIR' ---
+2026-04-14 11:58:11,168 - KostScraper - INFO - Starting Google Maps search for: kos UNAIR
+2026-04-14 11:58:16,317 - KostScraper - INFO - Scrolling map results to find listings for 'kos UNAIR'...
+2026-04-14 11:58:47,270 - KostScraper - INFO - Found 100 URLs for 'kos UNAIR'. Starting Deep Scrape...
+2026-04-14 12:00:03,270 - KostScraper - INFO - Finished deep scraping 'kos UNAIR', got 100 records.
+2026-04-14 12:00:03,271 - KostScraper - INFO - --- GMAPS: Searching for 'kos Surabaya Timur' ---
+2026-04-14 12:00:03,271 - KostScraper - INFO - Starting Google Maps search for: kos Surabaya Timur
+2026-04-14 12:00:07,096 - KostScraper - INFO - Scrolling map results to find listings for 'kos Surabaya Timur'...
+2026-04-14 12:00:39,768 - KostScraper - INFO - Found 100 URLs for 'kos Surabaya Timur'. Starting Deep Scrape...
+2026-04-14 12:02:00,695 - KostScraper - INFO - Finished deep scraping 'kos Surabaya Timur', got 100 records.
+2026-04-14 12:02:00,697 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos ITS' ---
+2026-04-14 12:02:00,697 - KostScraper - INFO - Starting Mamikos search for: kos ITS
+2026-04-14 12:02:14,655 - KostScraper - INFO - Found 0 items from Mamikos for 'kos ITS'
+2026-04-14 12:02:14,655 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos UNAIR' ---
+2026-04-14 12:02:14,655 - KostScraper - INFO - Starting Mamikos search for: kos UNAIR
+2026-04-14 12:02:30,587 - KostScraper - INFO - Found 0 items from Mamikos for 'kos UNAIR'
+2026-04-14 12:02:30,587 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos Surabaya Timur' ---
+2026-04-14 12:02:30,587 - KostScraper - INFO - Starting Mamikos search for: kos Surabaya Timur
+2026-04-14 12:02:45,170 - KostScraper - INFO - Found 0 items from Mamikos for 'kos Surabaya Timur'
+2026-04-14 12:02:45,170 - KostScraper - INFO - Starting Data Fusion and Deduplication...
+2026-04-14 12:02:45,180 - KostScraper - INFO - Deduplicator dropped 30 exact duplicate names.
+2026-04-14 12:02:45,183 - KostScraper - INFO - Cleaning data and calculating distances...
+2026-04-14 12:04:30,656 - KostScraper - INFO - Initializing Production Kost Scraper...
+2026-04-14 12:04:30,657 - KostScraper - INFO - --- GMAPS: Searching for 'kos ITS' ---
+2026-04-14 12:04:30,657 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 12:07:45,967 - KostScraper - INFO - Initializing Production Kost Scraper...
+2026-04-14 12:07:45,967 - KostScraper - INFO - --- GMAPS: Searching for 'kos ITS' ---
+2026-04-14 12:07:45,969 - KostScraper - INFO - Starting Google Maps search for: kos ITS
+2026-04-14 12:07:50,389 - KostScraper - INFO - Scrolling map results to find listings for 'kos ITS'...
+2026-04-14 12:08:36,358 - KostScraper - INFO - Found 99 URLs for 'kos ITS'. Starting Deep Scrape...
+2026-04-14 12:09:51,777 - KostScraper - INFO - Finished deep scraping 'kos ITS', got 99 records.
+2026-04-14 12:09:51,778 - KostScraper - INFO - --- GMAPS: Searching for 'kos UNAIR' ---
+2026-04-14 12:09:51,778 - KostScraper - INFO - Starting Google Maps search for: kos UNAIR
+2026-04-14 12:09:57,337 - KostScraper - INFO - Scrolling map results to find listings for 'kos UNAIR'...
+2026-04-14 12:10:28,423 - KostScraper - INFO - Found 100 URLs for 'kos UNAIR'. Starting Deep Scrape...
+2026-04-14 12:11:45,433 - KostScraper - INFO - Finished deep scraping 'kos UNAIR', got 100 records.
+2026-04-14 12:11:45,434 - KostScraper - INFO - --- GMAPS: Searching for 'kos Surabaya Timur' ---
+2026-04-14 12:11:45,434 - KostScraper - INFO - Starting Google Maps search for: kos Surabaya Timur
+2026-04-14 12:11:49,465 - KostScraper - INFO - Scrolling map results to find listings for 'kos Surabaya Timur'...
+2026-04-14 12:12:36,923 - KostScraper - INFO - Found 98 URLs for 'kos Surabaya Timur'. Starting Deep Scrape...
+2026-04-14 12:13:53,630 - KostScraper - INFO - Finished deep scraping 'kos Surabaya Timur', got 98 records.
+2026-04-14 12:13:53,630 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos ITS' ---
+2026-04-14 12:13:53,630 - KostScraper - INFO - Starting Mamikos search for: kos ITS
+2026-04-14 12:14:07,908 - KostScraper - INFO - Found 0 items from Mamikos for 'kos ITS'
+2026-04-14 12:14:07,908 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos UNAIR' ---
+2026-04-14 12:14:07,909 - KostScraper - INFO - Starting Mamikos search for: kos UNAIR
+2026-04-14 12:14:27,721 - KostScraper - INFO - Found 0 items from Mamikos for 'kos UNAIR'
+2026-04-14 12:14:27,722 - KostScraper - INFO - --- MAMIKOS: Searching for 'kos Surabaya Timur' ---
+2026-04-14 12:14:27,722 - KostScraper - INFO - Starting Mamikos search for: kos Surabaya Timur
+2026-04-14 12:14:41,061 - KostScraper - INFO - Found 0 items from Mamikos for 'kos Surabaya Timur'
+2026-04-14 12:14:41,062 - KostScraper - INFO - Starting Data Fusion and Deduplication...
+2026-04-14 12:14:41,069 - KostScraper - INFO - Deduplicator dropped 30 exact duplicate names.
+2026-04-14 12:14:41,070 - KostScraper - INFO - Cleaning data and calculating distances...
+2026-04-14 12:14:41,131 - KostScraper - ERROR - Permission denied to write data\kost_data.xlsx. Menulis ke data\backup_kost_data.xlsx sebagai gantinya.
+2026-04-14 12:14:41,260 - KostScraper - INFO - Generating map visualization...
+2026-04-14 12:14:41,278 - KostScraper - INFO - Map saved to data\kost_map_visualization.html

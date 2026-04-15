@@ -1,0 +1,22 @@
+scraping:
+  max_concurrent_pages: 5
+  max_maps_results: 100
+  headless: true
+  delay_range: [2, 5]
+
+keywords:
+  - kos ITS
+  - kos UNAIR
+  - kos Surabaya Timur
+
+coordinates:
+  ITS:
+    lat: -7.281970
+    lng: 112.795323
+  UNAIR:
+    lat: -7.268620
+    lng: 112.784690
+
+output:
+  dir: "data"
+  filename: "kost_data.xlsx"
